@@ -16,21 +16,21 @@
     "test:pwa": "playwright test -c playwright.pwa.config.ts"
   },
   "dependencies": {
-    "lucide-react": "^1.48.0",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^24.0.0",
-    "@types/react": "^19.3.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "prettier": "3.9.9",
-    "sharp": "^0.35.5",
-    "typescript": "~5.9.3",
-    "vite": "^8.3.1"
+    "@vitejs/plugin-react": "^6.3.1",
+    "prettier": "3.10.1",
+    "sharp": "^0.35.6",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.1"
   },
   "engines": {
     "node": ">=22.18.0"
